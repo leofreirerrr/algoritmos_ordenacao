@@ -19,7 +19,7 @@ def trocar(vetor, i, j, stats):
         vetor[i], vetor[j] = vetor[j], vetor[i]
         stats.trocas += 1
 
-xxxxxxxxxxxxxxxxxxxxxxxxx
+
 # QUICKSORT
 
 def particionar(vetor, inicio, fim, stats, tipo_pivo):
