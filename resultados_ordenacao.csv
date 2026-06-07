@@ -1,0 +1,501 @@
+algoritmo,cenario,n,repeticao,tempo_ms,comparacoes,trocas
+Quicksort pivo aleatorio,aleatorio,100,1,0.1253000009455718,669,318
+Quicksort pivo meio,aleatorio,100,1,0.12450000212993473,628,378
+Heapsort recursivo,aleatorio,100,1,0.22149999858811498,1038,594
+Heapsort nao-recursivo,aleatorio,100,1,0.21099999867146835,1038,594
+Quicksort pivo aleatorio,aleatorio,100,2,0.1272999943466857,541,292
+Quicksort pivo meio,aleatorio,100,2,0.13299999409355223,700,424
+Heapsort recursivo,aleatorio,100,2,0.21299999934853986,1020,576
+Heapsort nao-recursivo,aleatorio,100,2,0.20020000374643132,1020,576
+Quicksort pivo aleatorio,aleatorio,100,3,0.13469999976223335,573,306
+Quicksort pivo meio,aleatorio,100,3,0.12060000153724104,628,367
+Heapsort recursivo,aleatorio,100,3,0.21419999393401667,1018,576
+Heapsort nao-recursivo,aleatorio,100,3,0.20000000222353265,1018,576
+Quicksort pivo aleatorio,aleatorio,100,4,0.13339999713934958,625,283
+Quicksort pivo meio,aleatorio,100,4,0.11619999713730067,638,299
+Heapsort recursivo,aleatorio,100,4,0.2055000004475005,1022,574
+Heapsort nao-recursivo,aleatorio,100,4,0.19379999866941944,1022,574
+Quicksort pivo aleatorio,aleatorio,100,5,0.12799999967683107,554,266
+Quicksort pivo meio,aleatorio,100,5,0.12270000297576189,637,393
+Heapsort recursivo,aleatorio,100,5,0.16659999528201297,1013,563
+Heapsort nao-recursivo,aleatorio,100,5,0.19520000205375254,1013,563
+Quicksort pivo aleatorio,ordenado,100,1,0.13560000661527738,800,94
+Quicksort pivo meio,ordenado,100,1,0.07829999958630651,480,126
+Heapsort recursivo,ordenado,100,1,0.22310000349534675,1081,640
+Heapsort nao-recursivo,ordenado,100,1,0.21040000137872994,1081,640
+Quicksort pivo aleatorio,ordenado,100,2,0.11389999417588115,580,92
+Quicksort pivo meio,ordenado,100,2,0.0822000001790002,480,126
+Heapsort recursivo,ordenado,100,2,0.22339999850373715,1081,640
+Heapsort nao-recursivo,ordenado,100,2,0.20940000104019418,1081,640
+Quicksort pivo aleatorio,ordenado,100,3,0.14060000103199854,623,108
+Quicksort pivo meio,ordenado,100,3,0.08150000212481245,480,126
+Heapsort recursivo,ordenado,100,3,0.22370000078808516,1081,640
+Heapsort nao-recursivo,ordenado,100,3,0.21099999867146835,1081,640
+Quicksort pivo aleatorio,ordenado,100,4,0.1249999986612238,666,100
+Quicksort pivo meio,ordenado,100,4,0.07960000220919028,480,126
+Heapsort recursivo,ordenado,100,4,0.2218999943579547,1081,640
+Heapsort nao-recursivo,ordenado,100,4,0.2184999975725077,1081,640
+Quicksort pivo aleatorio,ordenado,100,5,0.12900000001536682,643,96
+Quicksort pivo meio,ordenado,100,5,0.08059999527176842,480,126
+Heapsort recursivo,ordenado,100,5,0.24359999952139333,1081,640
+Heapsort nao-recursivo,ordenado,100,5,0.22879999596625566,1081,640
+Quicksort pivo aleatorio,inversamente_ordenado,100,1,0.1362999973935075,608,268
+Quicksort pivo meio,inversamente_ordenado,100,1,0.10099999781232327,514,302
+Heapsort recursivo,inversamente_ordenado,100,1,0.18529999942984432,944,516
+Heapsort nao-recursivo,inversamente_ordenado,100,1,0.1756999990902841,944,516
+Quicksort pivo aleatorio,inversamente_ordenado,100,2,0.14039999950909987,655,312
+Quicksort pivo meio,inversamente_ordenado,100,2,0.148899998748675,514,302
+Heapsort recursivo,inversamente_ordenado,100,2,0.1838000025600195,944,516
+Heapsort nao-recursivo,inversamente_ordenado,100,2,0.17379999917466193,944,516
+Quicksort pivo aleatorio,inversamente_ordenado,100,3,0.1354000050923787,703,222
+Quicksort pivo meio,inversamente_ordenado,100,3,0.10269999620504677,514,302
+Heapsort recursivo,inversamente_ordenado,100,3,0.25350000214530155,944,516
+Heapsort nao-recursivo,inversamente_ordenado,100,3,0.1753999968059361,944,516
+Quicksort pivo aleatorio,inversamente_ordenado,100,4,0.1317000060225837,597,266
+Quicksort pivo meio,inversamente_ordenado,100,4,0.10069999552797526,514,302
+Heapsort recursivo,inversamente_ordenado,100,4,0.18770000315271318,944,516
+Heapsort nao-recursivo,inversamente_ordenado,100,4,0.14009999722475186,944,516
+Quicksort pivo aleatorio,inversamente_ordenado,100,5,0.12879999849246815,779,400
+Quicksort pivo meio,inversamente_ordenado,100,5,0.07899999764049426,514,302
+Heapsort recursivo,inversamente_ordenado,100,5,0.18350000027567148,944,516
+Heapsort nao-recursivo,inversamente_ordenado,100,5,0.19420000171521679,944,516
+Quicksort pivo aleatorio,quase_ordenado,100,1,0.12859999696956947,634,137
+Quicksort pivo meio,quase_ordenado,100,1,0.09529999806545675,496,189
+Heapsort recursivo,quase_ordenado,100,1,0.17579999985173345,1075,629
+Heapsort nao-recursivo,quase_ordenado,100,1,0.2167999991797842,1075,629
+Quicksort pivo aleatorio,quase_ordenado,100,2,0.11580000136746094,623,117
+Quicksort pivo meio,quase_ordenado,100,2,0.08479999814881012,485,151
+Heapsort recursivo,quase_ordenado,100,2,0.22610000451095402,1080,635
+Heapsort nao-recursivo,quase_ordenado,100,2,0.2117000040016137,1080,635
+Quicksort pivo aleatorio,quase_ordenado,100,3,0.13619999663205817,741,149
+Quicksort pivo meio,quase_ordenado,100,3,0.09470000077271834,488,173
+Heapsort recursivo,quase_ordenado,100,3,0.21719999494962394,1073,627
+Heapsort nao-recursivo,quase_ordenado,100,3,0.21830000332556665,1073,627
+Quicksort pivo aleatorio,quase_ordenado,100,4,0.1714000027277507,578,183
+Quicksort pivo meio,quase_ordenado,100,4,0.09970000246539712,497,195
+Heapsort recursivo,quase_ordenado,100,4,0.23920000239741057,1086,639
+Heapsort nao-recursivo,quase_ordenado,100,4,0.21469999774126336,1086,639
+Quicksort pivo aleatorio,quase_ordenado,100,5,0.14500000543193892,608,181
+Quicksort pivo meio,quase_ordenado,100,5,0.0746000005165115,495,189
+Heapsort recursivo,quase_ordenado,100,5,0.18740000086836517,1082,637
+Heapsort nao-recursivo,quase_ordenado,100,5,0.20190000213915482,1082,637
+Quicksort pivo aleatorio,muitos_repetidos,100,1,0.12089999654563144,746,290
+Quicksort pivo meio,muitos_repetidos,100,1,0.15559999883407727,959,475
+Heapsort recursivo,muitos_repetidos,100,1,0.20419999782461673,1010,542
+Heapsort nao-recursivo,muitos_repetidos,100,1,0.15609999536536634,1010,542
+Quicksort pivo aleatorio,muitos_repetidos,100,2,0.12849999620812014,864,325
+Quicksort pivo meio,muitos_repetidos,100,2,0.10109999857377261,857,299
+Heapsort recursivo,muitos_repetidos,100,2,0.15439999697264284,979,529
+Heapsort nao-recursivo,muitos_repetidos,100,2,0.1823999991756864,979,529
+Quicksort pivo aleatorio,muitos_repetidos,100,3,0.1666999960434623,968,296
+Quicksort pivo meio,muitos_repetidos,100,3,0.1320999945164658,958,536
+Heapsort recursivo,muitos_repetidos,100,3,0.1590999963809736,1007,548
+Heapsort nao-recursivo,muitos_repetidos,100,3,0.15100000018719584,1007,548
+Quicksort pivo aleatorio,muitos_repetidos,100,4,0.14170000213198364,1133,306
+Quicksort pivo meio,muitos_repetidos,100,4,0.1033000007737428,814,339
+Heapsort recursivo,muitos_repetidos,100,4,0.1914000022225082,982,534
+Heapsort nao-recursivo,muitos_repetidos,100,4,0.17050000315066427,982,534
+Quicksort pivo aleatorio,muitos_repetidos,100,5,0.12430000060703605,778,322
+Quicksort pivo meio,muitos_repetidos,100,5,0.10739999561337754,843,362
+Heapsort recursivo,muitos_repetidos,100,5,0.1621999981580302,998,553
+Heapsort nao-recursivo,muitos_repetidos,100,5,0.15440000424860045,998,553
+Quicksort pivo aleatorio,aleatorio,500,1,0.818499996967148,4841,2740
+Quicksort pivo meio,aleatorio,500,1,0.9853000010480173,5481,2986
+Heapsort recursivo,aleatorio,500,1,1.3840000028721988,7445,4057
+Heapsort nao-recursivo,aleatorio,500,1,1.4444999978877604,7445,4057
+Quicksort pivo aleatorio,aleatorio,500,2,0.8961999992607161,4405,2183
+Quicksort pivo meio,aleatorio,500,2,0.8376999976462685,5207,2280
+Heapsort recursivo,aleatorio,500,2,1.5836999955354258,7418,4048
+Heapsort nao-recursivo,aleatorio,500,2,1.437300001271069,7418,4048
+Quicksort pivo aleatorio,aleatorio,500,3,0.9834999946178868,4609,2428
+Quicksort pivo meio,aleatorio,500,3,0.9769000025698915,5530,2954
+Heapsort recursivo,aleatorio,500,3,1.5062999955262057,7425,4031
+Heapsort nao-recursivo,aleatorio,500,3,1.4134000011836179,7425,4031
+Quicksort pivo aleatorio,aleatorio,500,4,0.9042000019690022,4313,2392
+Quicksort pivo meio,aleatorio,500,4,1.0070999996969476,4701,2587
+Heapsort recursivo,aleatorio,500,4,1.5838999970583245,7415,4023
+Heapsort nao-recursivo,aleatorio,500,4,1.675399995292537,7415,4023
+Quicksort pivo aleatorio,aleatorio,500,5,1.0787999999593012,5218,2657
+Quicksort pivo meio,aleatorio,500,5,0.9024000028148293,5282,2334
+Heapsort recursivo,aleatorio,500,5,1.283799996599555,7426,4044
+Heapsort nao-recursivo,aleatorio,500,5,1.3490000055753626,7426,4044
+Quicksort pivo aleatorio,ordenado,500,1,0.9628999978303909,5267,514
+Quicksort pivo meio,ordenado,500,1,0.6044999972800724,3498,510
+Heapsort recursivo,ordenado,500,1,1.5666999970562756,7756,4354
+Heapsort nao-recursivo,ordenado,500,1,1.484699998400174,7756,4354
+Quicksort pivo aleatorio,ordenado,500,2,0.680500001180917,5263,510
+Quicksort pivo meio,ordenado,500,2,0.397000003431458,3498,510
+Heapsort recursivo,ordenado,500,2,1.251800000318326,7756,4354
+Heapsort nao-recursivo,ordenado,500,2,1.414800004567951,7756,4354
+Quicksort pivo aleatorio,ordenado,500,3,0.7517999983974732,4567,474
+Quicksort pivo meio,ordenado,500,3,0.4895000020042062,3498,510
+Heapsort recursivo,ordenado,500,3,1.477300000260584,7756,4354
+Heapsort nao-recursivo,ordenado,500,3,1.211800001328811,7756,4354
+Quicksort pivo aleatorio,ordenado,500,4,0.651599999400787,5080,514
+Quicksort pivo meio,ordenado,500,4,0.4112999959033914,3498,510
+Heapsort recursivo,ordenado,500,4,1.2511000022641383,7756,4354
+Heapsort nao-recursivo,ordenado,500,4,1.4641000016126782,7756,4354
+Quicksort pivo aleatorio,ordenado,500,5,0.8394000033149496,5067,506
+Quicksort pivo meio,ordenado,500,5,0.4413999995449558,3498,510
+Heapsort recursivo,ordenado,500,5,1.5328999943449162,7756,4354
+Heapsort nao-recursivo,ordenado,500,5,1.2593999999808148,7756,4354
+Quicksort pivo aleatorio,inversamente_ordenado,500,1,0.9049000000231899,4601,1746
+Quicksort pivo meio,inversamente_ordenado,500,1,0.5565999963437207,3696,2104
+Heapsort recursivo,inversamente_ordenado,500,1,1.552199995785486,7010,3676
+Heapsort nao-recursivo,inversamente_ordenado,500,1,1.178400001663249,7010,3676
+Quicksort pivo aleatorio,inversamente_ordenado,500,2,0.8785000027273782,4497,1898
+Quicksort pivo meio,inversamente_ordenado,500,2,0.6088999944040552,3696,2104
+Heapsort recursivo,inversamente_ordenado,500,2,1.5618000034010038,7010,3676
+Heapsort nao-recursivo,inversamente_ordenado,500,2,1.0737999982666224,7010,3676
+Quicksort pivo aleatorio,inversamente_ordenado,500,3,0.9561000042594969,5169,3338
+Quicksort pivo meio,inversamente_ordenado,500,3,0.7213999997475185,3696,2104
+Heapsort recursivo,inversamente_ordenado,500,3,1.0822999975061975,7010,3676
+Heapsort nao-recursivo,inversamente_ordenado,500,3,1.327100006164983,7010,3676
+Quicksort pivo aleatorio,inversamente_ordenado,500,4,0.7714999956078827,4905,2564
+Quicksort pivo meio,inversamente_ordenado,500,4,0.5354000022634864,3696,2104
+Heapsort recursivo,inversamente_ordenado,500,4,1.0878999964916147,7010,3676
+Heapsort nao-recursivo,inversamente_ordenado,500,4,1.0477999967406504,7010,3676
+Quicksort pivo aleatorio,inversamente_ordenado,500,5,0.6667999987257645,4564,1634
+Quicksort pivo meio,inversamente_ordenado,500,5,0.8153999951900914,3696,2104
+Heapsort recursivo,inversamente_ordenado,500,5,1.3543000022764318,7010,3676
+Heapsort nao-recursivo,inversamente_ordenado,500,5,1.3433999993139878,7010,3676
+Quicksort pivo aleatorio,quase_ordenado,500,1,0.8575999963795766,4549,1454
+Quicksort pivo meio,quase_ordenado,500,1,0.781700000516139,3975,1430
+Heapsort recursivo,quase_ordenado,500,1,3.8820000045234337,7722,4312
+Heapsort nao-recursivo,quase_ordenado,500,1,1.8277999988640659,7722,4312
+Quicksort pivo aleatorio,quase_ordenado,500,2,1.247000000148546,5164,1207
+Quicksort pivo meio,quase_ordenado,500,2,0.5949999977019615,4154,1577
+Heapsort recursivo,quase_ordenado,500,2,2.315800003998447,7710,4303
+Heapsort nao-recursivo,quase_ordenado,500,2,1.770299997588154,7710,4303
+Quicksort pivo aleatorio,quase_ordenado,500,3,1.323900003626477,5059,1361
+Quicksort pivo meio,quase_ordenado,500,3,0.9800000043469481,3939,1437
+Heapsort recursivo,quase_ordenado,500,3,1.618000002054032,7703,4307
+Heapsort nao-recursivo,quase_ordenado,500,3,1.330200000666082,7703,4307
+Quicksort pivo aleatorio,quase_ordenado,500,4,1.3140000010025688,4720,1433
+Quicksort pivo meio,quase_ordenado,500,4,1.0525000034249388,4056,1621
+Heapsort recursivo,quase_ordenado,500,4,2.28390000120271,7707,4315
+Heapsort nao-recursivo,quase_ordenado,500,4,1.4573000007658266,7707,4315
+Quicksort pivo aleatorio,quase_ordenado,500,5,0.8397999990847893,4824,1433
+Quicksort pivo meio,quase_ordenado,500,5,1.0810000021592714,4104,1581
+Heapsort recursivo,quase_ordenado,500,5,1.4691999967908487,7721,4299
+Heapsort nao-recursivo,quase_ordenado,500,5,1.6160000013769604,7721,4299
+Quicksort pivo aleatorio,muitos_repetidos,500,1,1.9683999998960644,14171,1842
+Quicksort pivo meio,muitos_repetidos,500,1,1.4862999960314482,13342,1630
+Heapsort recursivo,muitos_repetidos,500,1,1.7609999995329417,7041,3712
+Heapsort nao-recursivo,muitos_repetidos,500,1,1.3347999993129633,7041,3712
+Quicksort pivo aleatorio,muitos_repetidos,500,2,1.9374000039533712,12735,1746
+Quicksort pivo meio,muitos_repetidos,500,2,1.985999995667953,12916,1917
+Heapsort recursivo,muitos_repetidos,500,2,1.621700001123827,7048,3734
+Heapsort nao-recursivo,muitos_repetidos,500,2,1.155600002675783,7048,3734
+Quicksort pivo aleatorio,muitos_repetidos,500,3,2.0087000011699274,13794,2058
+Quicksort pivo meio,muitos_repetidos,500,3,1.3483000002452172,13482,1979
+Heapsort recursivo,muitos_repetidos,500,3,1.2435999960871413,7142,3763
+Heapsort nao-recursivo,muitos_repetidos,500,3,1.3054000010015443,7142,3763
+Quicksort pivo aleatorio,muitos_repetidos,500,4,1.469799994083587,13153,1843
+Quicksort pivo meio,muitos_repetidos,500,4,1.1283999992883764,13424,2000
+Heapsort recursivo,muitos_repetidos,500,4,1.108899996324908,7084,3768
+Heapsort nao-recursivo,muitos_repetidos,500,4,1.4711999974679202,7084,3768
+Quicksort pivo aleatorio,muitos_repetidos,500,5,1.585400001204107,13306,1822
+Quicksort pivo meio,muitos_repetidos,500,5,1.4338999972096644,13632,2054
+Heapsort recursivo,muitos_repetidos,500,5,1.1637000061455183,7034,3716
+Heapsort nao-recursivo,muitos_repetidos,500,5,1.2618000037036836,7034,3716
+Quicksort pivo aleatorio,aleatorio,1000,1,1.9260000044596381,11021,5513
+Quicksort pivo meio,aleatorio,1000,1,1.7361999998684041,11250,5698
+Heapsort recursivo,aleatorio,1000,1,2.786100005323533,16804,9044
+Heapsort nao-recursivo,aleatorio,1000,1,2.9940999957034364,16804,9044
+Quicksort pivo aleatorio,aleatorio,1000,2,2.119200005836319,10388,5721
+Quicksort pivo meio,aleatorio,1000,2,1.7480000024079345,10498,4977
+Heapsort recursivo,aleatorio,1000,2,3.2417000038549304,16843,9065
+Heapsort nao-recursivo,aleatorio,1000,2,2.8173999962746166,16843,9065
+Quicksort pivo aleatorio,aleatorio,1000,3,1.9033999997191131,10496,5280
+Quicksort pivo meio,aleatorio,1000,3,1.9199000016669743,11527,5415
+Heapsort recursivo,aleatorio,1000,3,2.9164999941713177,16821,9061
+Heapsort nao-recursivo,aleatorio,1000,3,2.9709000009461306,16821,9061
+Quicksort pivo aleatorio,aleatorio,1000,4,1.955799998540897,10884,5192
+Quicksort pivo meio,aleatorio,1000,4,1.9290999989607371,11500,6065
+Heapsort recursivo,aleatorio,1000,4,2.946999993582722,16885,9083
+Heapsort nao-recursivo,aleatorio,1000,4,2.8765000024577603,16885,9083
+Quicksort pivo aleatorio,aleatorio,1000,5,2.137600000423845,10666,5798
+Quicksort pivo meio,aleatorio,1000,5,1.7745000004651956,11251,5891
+Heapsort recursivo,aleatorio,1000,5,3.017500006535556,16834,9064
+Heapsort nao-recursivo,aleatorio,1000,5,2.8025999999954365,16834,9064
+Quicksort pivo aleatorio,ordenado,1000,1,1.4990999989095144,11062,1010
+Quicksort pivo meio,ordenado,1000,1,0.9127000012085773,7987,1022
+Heapsort recursivo,ordenado,1000,1,3.1923999995342456,17583,9708
+Heapsort nao-recursivo,ordenado,1000,1,2.917399993748404,17583,9708
+Quicksort pivo aleatorio,ordenado,1000,2,1.7394999958924018,11233,1014
+Quicksort pivo meio,ordenado,1000,2,1.0379000013926998,7987,1022
+Heapsort recursivo,ordenado,1000,2,2.893700002459809,17583,9708
+Heapsort nao-recursivo,ordenado,1000,2,2.987500003655441,17583,9708
+Quicksort pivo aleatorio,ordenado,1000,3,1.6144000037456863,10928,996
+Quicksort pivo meio,ordenado,1000,3,1.3154999978723936,7987,1022
+Heapsort recursivo,ordenado,1000,3,3.1791000001248904,17583,9708
+Heapsort nao-recursivo,ordenado,1000,3,2.941799997643102,17583,9708
+Quicksort pivo aleatorio,ordenado,1000,4,1.4977999962866306,10058,1010
+Quicksort pivo meio,ordenado,1000,4,1.0550000006332994,7987,1022
+Heapsort recursivo,ordenado,1000,4,3.32660000276519,17583,9708
+Heapsort nao-recursivo,ordenado,1000,4,2.9619000051752664,17583,9708
+Quicksort pivo aleatorio,ordenado,1000,5,1.5786000003572553,10717,1000
+Quicksort pivo meio,ordenado,1000,5,0.9069999941857532,7987,1022
+Heapsort recursivo,ordenado,1000,5,3.3228000029339455,17583,9708
+Heapsort nao-recursivo,ordenado,1000,5,3.1185000043478794,17583,9708
+Quicksort pivo aleatorio,inversamente_ordenado,1000,1,1.6636999935144559,10027,4532
+Quicksort pivo meio,inversamente_ordenado,1000,1,1.3345999977900647,8406,4724
+Heapsort recursivo,inversamente_ordenado,1000,1,2.824399998644367,15965,8316
+Heapsort nao-recursivo,inversamente_ordenado,1000,1,2.7534999971976504,15965,8316
+Quicksort pivo aleatorio,inversamente_ordenado,1000,2,1.7217999993590638,10461,4238
+Quicksort pivo meio,inversamente_ordenado,1000,2,1.235900002939161,8406,4724
+Heapsort recursivo,inversamente_ordenado,1000,2,3.1959999978425913,15965,8316
+Heapsort nao-recursivo,inversamente_ordenado,1000,2,2.551199999288656,15965,8316
+Quicksort pivo aleatorio,inversamente_ordenado,1000,3,2.00349999795435,11577,4616
+Quicksort pivo meio,inversamente_ordenado,1000,3,1.5218999978969805,8406,4724
+Heapsort recursivo,inversamente_ordenado,1000,3,2.9961999971419573,15965,8316
+Heapsort nao-recursivo,inversamente_ordenado,1000,3,2.813099999912083,15965,8316
+Quicksort pivo aleatorio,inversamente_ordenado,1000,4,1.8544999984442256,12110,4948
+Quicksort pivo meio,inversamente_ordenado,1000,4,1.229199995577801,8406,4724
+Heapsort recursivo,inversamente_ordenado,1000,4,2.750699997704942,15965,8316
+Heapsort nao-recursivo,inversamente_ordenado,1000,4,2.534300001570955,15965,8316
+Quicksort pivo aleatorio,inversamente_ordenado,1000,5,1.8922000017482787,11381,6112
+Quicksort pivo meio,inversamente_ordenado,1000,5,1.2089999945601448,8406,4724
+Heapsort recursivo,inversamente_ordenado,1000,5,2.916700002970174,15965,8316
+Heapsort nao-recursivo,inversamente_ordenado,1000,5,2.6613000009092502,15965,8316
+Quicksort pivo aleatorio,quase_ordenado,1000,1,1.6026999946916476,10374,3502
+Quicksort pivo meio,quase_ordenado,1000,1,1.5424999946844764,9785,3996
+Heapsort recursivo,quase_ordenado,1000,1,3.228800000215415,17505,9652
+Heapsort nao-recursivo,quase_ordenado,1000,1,3.072699997574091,17505,9652
+Quicksort pivo aleatorio,quase_ordenado,1000,2,1.658300003327895,10294,3428
+Quicksort pivo meio,quase_ordenado,1000,2,1.3412000043899752,9545,3728
+Heapsort recursivo,quase_ordenado,1000,2,3.0757999993511476,17452,9638
+Heapsort nao-recursivo,quase_ordenado,1000,2,3.057200003240723,17452,9638
+Quicksort pivo aleatorio,quase_ordenado,1000,3,1.8530000015744008,11530,3804
+Quicksort pivo meio,quase_ordenado,1000,3,1.5108000006875955,9866,3696
+Heapsort recursivo,quase_ordenado,1000,3,3.0256999962148257,17484,9646
+Heapsort nao-recursivo,quase_ordenado,1000,3,2.9192000001785345,17484,9646
+Quicksort pivo aleatorio,quase_ordenado,1000,4,1.6815999988466501,9830,3712
+Quicksort pivo meio,quase_ordenado,1000,4,1.339499998721294,9666,3750
+Heapsort recursivo,quase_ordenado,1000,4,2.905499997723382,17483,9640
+Heapsort nao-recursivo,quase_ordenado,1000,4,3.00690000585746,17483,9640
+Quicksort pivo aleatorio,quase_ordenado,1000,5,1.879199997347314,10825,3878
+Quicksort pivo meio,quase_ordenado,1000,5,1.634500004001893,9728,3734
+Heapsort recursivo,quase_ordenado,1000,5,3.0695000023115426,17486,9656
+Heapsort nao-recursivo,quase_ordenado,1000,5,3.3474000010755844,17486,9656
+Quicksort pivo aleatorio,muitos_repetidos,1000,1,4.463400000531692,48224,3485
+Quicksort pivo meio,muitos_repetidos,1000,1,4.553099999611732,52017,3598
+Heapsort recursivo,muitos_repetidos,1000,1,2.9269000006024726,15839,8326
+Heapsort nao-recursivo,muitos_repetidos,1000,1,2.77539999660803,15839,8326
+Quicksort pivo aleatorio,muitos_repetidos,1000,2,4.947100002027582,50320,3379
+Quicksort pivo meio,muitos_repetidos,1000,2,4.04780000098981,48952,3889
+Heapsort recursivo,muitos_repetidos,1000,2,2.6112999985343777,15976,8390
+Heapsort nao-recursivo,muitos_repetidos,1000,2,2.4296999981743284,15976,8390
+Quicksort pivo aleatorio,muitos_repetidos,1000,3,4.636600002413616,49906,3767
+Quicksort pivo meio,muitos_repetidos,1000,3,4.71809999726247,49313,4338
+Heapsort recursivo,muitos_repetidos,1000,3,2.704899998207111,15902,8346
+Heapsort nao-recursivo,muitos_repetidos,1000,3,2.60800000251038,15902,8346
+Quicksort pivo aleatorio,muitos_repetidos,1000,4,4.718399999546818,49167,4101
+Quicksort pivo meio,muitos_repetidos,1000,4,4.107799999474082,49413,3841
+Heapsort recursivo,muitos_repetidos,1000,4,2.7523000026121736,15719,8226
+Heapsort nao-recursivo,muitos_repetidos,1000,4,2.550999997765757,15719,8226
+Quicksort pivo aleatorio,muitos_repetidos,1000,5,4.833099999814294,49596,4103
+Quicksort pivo meio,muitos_repetidos,1000,5,4.20769999618642,48668,3561
+Heapsort recursivo,muitos_repetidos,1000,5,2.544599999964703,15946,8365
+Heapsort nao-recursivo,muitos_repetidos,1000,5,2.723699995840434,15946,8365
+Quicksort pivo aleatorio,aleatorio,2000,1,4.504899996391032,27736,16133
+Quicksort pivo meio,aleatorio,2000,1,3.7688000011257827,25659,10553
+Heapsort recursivo,aleatorio,2000,1,6.440299999667332,37696,20123
+Heapsort nao-recursivo,aleatorio,2000,1,6.533500003570225,37696,20123
+Quicksort pivo aleatorio,aleatorio,2000,2,3.84920000215061,23862,12102
+Quicksort pivo meio,aleatorio,2000,2,4.014900005131494,26199,15234
+Heapsort recursivo,aleatorio,2000,2,6.691399998089764,37725,20182
+Heapsort nao-recursivo,aleatorio,2000,2,6.079799997678492,37725,20182
+Quicksort pivo aleatorio,aleatorio,2000,3,4.854599996178877,26217,12681
+Quicksort pivo meio,aleatorio,2000,3,3.6805000054300763,24674,13418
+Heapsort recursivo,aleatorio,2000,3,6.7519000003812835,37745,20204
+Heapsort nao-recursivo,aleatorio,2000,3,6.149000000732485,37745,20204
+Quicksort pivo aleatorio,aleatorio,2000,4,3.8806000011391006,22893,10873
+Quicksort pivo meio,aleatorio,2000,4,3.7442999964696355,24383,13299
+Heapsort recursivo,aleatorio,2000,4,7.435400002577808,37703,20157
+Heapsort nao-recursivo,aleatorio,2000,4,5.83829999959562,37703,20157
+Quicksort pivo aleatorio,aleatorio,2000,5,4.552200000034645,25749,13512
+Quicksort pivo meio,aleatorio,2000,5,4.320100000768434,26762,12064
+Heapsort recursivo,aleatorio,2000,5,6.237500005227048,37754,20207
+Heapsort nao-recursivo,aleatorio,2000,5,6.034399993950501,37754,20207
+Quicksort pivo aleatorio,ordenado,2000,1,3.4357999975327402,23744,2016
+Quicksort pivo meio,ordenado,2000,1,2.403299993602559,17964,2046
+Heapsort recursivo,ordenado,2000,1,6.641400002990849,39159,21300
+Heapsort nao-recursivo,ordenado,2000,1,6.598699997994117,39159,21300
+Quicksort pivo aleatorio,ordenado,2000,2,3.9926000026753172,30427,2028
+Quicksort pivo meio,ordenado,2000,2,2.2159000000101514,17964,2046
+Heapsort recursivo,ordenado,2000,2,6.841000002168585,39159,21300
+Heapsort nao-recursivo,ordenado,2000,2,6.221199997526128,39159,21300
+Quicksort pivo aleatorio,ordenado,2000,3,3.5571999978856184,25308,1968
+Quicksort pivo meio,ordenado,2000,3,2.416399998764973,17964,2046
+Heapsort recursivo,ordenado,2000,3,8.281099995656405,39159,21300
+Heapsort nao-recursivo,ordenado,2000,3,6.112400005804375,39159,21300
+Quicksort pivo aleatorio,ordenado,2000,4,3.176599995640572,23446,1982
+Quicksort pivo meio,ordenado,2000,4,2.421400000457652,17964,2046
+Heapsort recursivo,ordenado,2000,4,6.778700000722893,39159,21300
+Heapsort nao-recursivo,ordenado,2000,4,6.425899999157991,39159,21300
+Quicksort pivo aleatorio,ordenado,2000,5,3.406299998459872,24527,2030
+Quicksort pivo meio,ordenado,2000,5,2.2298000039882027,17964,2046
+Heapsort recursivo,ordenado,2000,5,6.540700000186916,39159,21300
+Heapsort nao-recursivo,ordenado,2000,5,6.310699995083269,39159,21300
+Quicksort pivo aleatorio,inversamente_ordenado,2000,1,3.846399995381944,23065,9230
+Quicksort pivo meio,inversamente_ordenado,2000,1,2.870299998903647,18799,10442
+Heapsort recursivo,inversamente_ordenado,2000,1,6.143400001747068,35964,18708
+Heapsort nao-recursivo,inversamente_ordenado,2000,1,5.671299993991852,35964,18708
+Quicksort pivo aleatorio,inversamente_ordenado,2000,2,3.76249999681022,24203,10384
+Quicksort pivo meio,inversamente_ordenado,2000,2,2.9561999981524423,18799,10442
+Heapsort recursivo,inversamente_ordenado,2000,2,6.033500001649372,35964,18708
+Heapsort nao-recursivo,inversamente_ordenado,2000,2,5.555099996854551,35964,18708
+Quicksort pivo aleatorio,inversamente_ordenado,2000,3,3.7717000013799407,23403,9668
+Quicksort pivo meio,inversamente_ordenado,2000,3,3.1321000060415827,18799,10442
+Heapsort recursivo,inversamente_ordenado,2000,3,5.836899996211287,35964,18708
+Heapsort nao-recursivo,inversamente_ordenado,2000,3,5.539999998291023,35964,18708
+Quicksort pivo aleatorio,inversamente_ordenado,2000,4,3.5869999992428347,22377,10328
+Quicksort pivo meio,inversamente_ordenado,2000,4,3.0311999944387935,18799,10442
+Heapsort recursivo,inversamente_ordenado,2000,4,6.056600002921186,35964,18708
+Heapsort nao-recursivo,inversamente_ordenado,2000,4,5.4909000027691945,35964,18708
+Quicksort pivo aleatorio,inversamente_ordenado,2000,5,3.8178000031621195,24607,10570
+Quicksort pivo meio,inversamente_ordenado,2000,5,2.936100005172193,18799,10442
+Heapsort recursivo,inversamente_ordenado,2000,5,7.437899999786168,35964,18708
+Heapsort nao-recursivo,inversamente_ordenado,2000,5,5.626500002108514,35964,18708
+Quicksort pivo aleatorio,quase_ordenado,2000,1,3.6418000017874874,23978,8112
+Quicksort pivo meio,quase_ordenado,2000,1,3.20320000173524,22755,9226
+Heapsort recursivo,quase_ordenado,2000,1,6.625599999097176,39049,21334
+Heapsort nao-recursivo,quase_ordenado,2000,1,6.186300000990741,39049,21334
+Quicksort pivo aleatorio,quase_ordenado,2000,2,4.334899997047614,25897,11326
+Quicksort pivo meio,quase_ordenado,2000,2,3.5293000037199818,22820,9174
+Heapsort recursivo,quase_ordenado,2000,2,6.921800006239209,39094,21362
+Heapsort nao-recursivo,quase_ordenado,2000,2,6.349800001771655,39094,21362
+Quicksort pivo aleatorio,quase_ordenado,2000,3,4.1119000015896745,25253,9608
+Quicksort pivo meio,quase_ordenado,2000,3,3.4947000021929853,22572,9042
+Heapsort recursivo,quase_ordenado,2000,3,6.764300000213552,39065,21332
+Heapsort nao-recursivo,quase_ordenado,2000,3,6.738600000971928,39065,21332
+Quicksort pivo aleatorio,quase_ordenado,2000,4,4.00219999573892,23203,9118
+Quicksort pivo meio,quase_ordenado,2000,4,3.7601999938488007,22602,8918
+Heapsort recursivo,quase_ordenado,2000,4,6.931800002348609,39070,21370
+Heapsort nao-recursivo,quase_ordenado,2000,4,6.234700005734339,39070,21370
+Quicksort pivo aleatorio,quase_ordenado,2000,5,4.285700000764336,24503,9264
+Quicksort pivo meio,quase_ordenado,2000,5,3.191499999957159,22521,8668
+Heapsort recursivo,quase_ordenado,2000,5,6.736199997249059,39119,21350
+Heapsort nao-recursivo,quase_ordenado,2000,5,6.227700003364589,39119,21350
+Quicksort pivo aleatorio,muitos_repetidos,2000,1,15.068000000610482,187928,7398
+Quicksort pivo meio,muitos_repetidos,2000,1,14.396400001714937,189659,6685
+Heapsort recursivo,muitos_repetidos,2000,1,5.9292999940225855,35193,18392
+Heapsort nao-recursivo,muitos_repetidos,2000,1,5.508300004294142,35193,18392
+Quicksort pivo aleatorio,muitos_repetidos,2000,2,14.956099999835715,187762,7817
+Quicksort pivo meio,muitos_repetidos,2000,2,13.879200007067993,190026,8278
+Heapsort recursivo,muitos_repetidos,2000,2,5.7373000017832965,35267,18445
+Heapsort nao-recursivo,muitos_repetidos,2000,2,5.662499999743886,35267,18445
+Quicksort pivo aleatorio,muitos_repetidos,2000,3,14.481600002909545,191304,7760
+Quicksort pivo meio,muitos_repetidos,2000,3,13.79090000409633,190094,6909
+Heapsort recursivo,muitos_repetidos,2000,3,5.793300006189384,35281,18394
+Heapsort nao-recursivo,muitos_repetidos,2000,3,5.4289000036078505,35281,18394
+Quicksort pivo aleatorio,muitos_repetidos,2000,4,15.255700003763195,193230,8575
+Quicksort pivo meio,muitos_repetidos,2000,4,14.00199999625329,189842,7615
+Heapsort recursivo,muitos_repetidos,2000,4,6.079200000385754,35621,18608
+Heapsort nao-recursivo,muitos_repetidos,2000,4,5.837800003064331,35621,18608
+Quicksort pivo aleatorio,muitos_repetidos,2000,5,21.187600003031548,190092,7887
+Quicksort pivo meio,muitos_repetidos,2000,5,15.747899997222703,188469,8467
+Heapsort recursivo,muitos_repetidos,2000,5,6.09200000326382,35636,18635
+Heapsort nao-recursivo,muitos_repetidos,2000,5,6.141899997601286,35636,18635
+Quicksort pivo aleatorio,aleatorio,5000,1,10.634899997967295,68244,35549
+Quicksort pivo meio,aleatorio,5000,1,9.52740000502672,71301,34681
+Heapsort recursivo,aleatorio,5000,1,17.4198000022443,107788,57118
+Heapsort nao-recursivo,aleatorio,5000,1,16.125100002682302,107788,57118
+Quicksort pivo aleatorio,aleatorio,5000,2,10.548500002187211,67015,36715
+Quicksort pivo meio,aleatorio,5000,2,10.013799997977912,74944,38065
+Heapsort recursivo,aleatorio,5000,2,18.055500004265923,107705,57057
+Heapsort nao-recursivo,aleatorio,5000,2,16.40600000246195,107705,57057
+Quicksort pivo aleatorio,aleatorio,5000,3,10.066200004075654,70605,32734
+Quicksort pivo meio,aleatorio,5000,3,10.691100003896281,71836,36460
+Heapsort recursivo,aleatorio,5000,3,17.22639999934472,107695,57068
+Heapsort nao-recursivo,aleatorio,5000,3,16.40190000034636,107695,57068
+Quicksort pivo aleatorio,aleatorio,5000,4,10.25610000215238,70695,33177
+Quicksort pivo meio,aleatorio,5000,4,9.615800001483876,70344,36472
+Heapsort recursivo,aleatorio,5000,4,17.477599998528603,107640,57036
+Heapsort nao-recursivo,aleatorio,5000,4,16.25899999635294,107640,57036
+Quicksort pivo aleatorio,aleatorio,5000,5,10.01420000102371,69837,32118
+Quicksort pivo meio,aleatorio,5000,5,9.972500003641471,71807,39555
+Heapsort recursivo,aleatorio,5000,5,17.034299999068025,107712,57141
+Heapsort nao-recursivo,aleatorio,5000,5,16.49819999875035,107712,57141
+Quicksort pivo aleatorio,ordenado,5000,1,8.442700003797654,72662,5022
+Quicksort pivo meio,ordenado,5000,1,6.478800001787022,51822,5904
+Heapsort recursivo,ordenado,5000,1,17.908299996634014,112126,60932
+Heapsort nao-recursivo,ordenado,5000,1,17.237100000784267,112126,60932
+Quicksort pivo aleatorio,ordenado,5000,2,9.21359999483684,74750,4922
+Quicksort pivo meio,ordenado,5000,2,6.062899999960791,51822,5904
+Heapsort recursivo,ordenado,5000,2,20.15160000155447,112126,60932
+Heapsort nao-recursivo,ordenado,5000,2,18.52379999763798,112126,60932
+Quicksort pivo aleatorio,ordenado,5000,3,8.762899997236673,69398,5044
+Quicksort pivo meio,ordenado,5000,3,6.069900002330542,51822,5904
+Heapsort recursivo,ordenado,5000,3,17.866499998490326,112126,60932
+Heapsort nao-recursivo,ordenado,5000,3,17.42349999403814,112126,60932
+Quicksort pivo aleatorio,ordenado,5000,4,8.196800001314841,67782,4976
+Quicksort pivo meio,ordenado,5000,4,6.695200005196966,51822,5904
+Heapsort recursivo,ordenado,5000,4,18.215100004454143,112126,60932
+Heapsort nao-recursivo,ordenado,5000,4,16.937000000325497,112126,60932
+Quicksort pivo aleatorio,ordenado,5000,5,10.262199997669086,72556,4988
+Quicksort pivo meio,ordenado,5000,5,6.15529999777209,51822,5904
+Heapsort recursivo,ordenado,5000,5,18.05410000088159,112126,60932
+Heapsort nao-recursivo,ordenado,5000,5,16.840299998875707,112126,60932
+Quicksort pivo aleatorio,inversamente_ordenado,5000,1,9.54450000426732,67754,25486
+Quicksort pivo meio,inversamente_ordenado,5000,1,7.849699999496806,53682,29266
+Heapsort recursivo,inversamente_ordenado,5000,1,16.676300001563504,103227,53436
+Heapsort nao-recursivo,inversamente_ordenado,5000,1,15.419300005305558,103227,53436
+Quicksort pivo aleatorio,inversamente_ordenado,5000,2,10.458899996592663,71942,33174
+Quicksort pivo meio,inversamente_ordenado,5000,2,7.83400000364054,53682,29266
+Heapsort recursivo,inversamente_ordenado,5000,2,16.02439999987837,103227,53436
+Heapsort nao-recursivo,inversamente_ordenado,5000,2,15.33449999988079,103227,53436
+Quicksort pivo aleatorio,inversamente_ordenado,5000,3,9.3949000001885,68078,26816
+Quicksort pivo meio,inversamente_ordenado,5000,3,7.923000004666392,53682,29266
+Heapsort recursivo,inversamente_ordenado,5000,3,16.0671000048751,103227,53436
+Heapsort nao-recursivo,inversamente_ordenado,5000,3,15.624399995431304,103227,53436
+Quicksort pivo aleatorio,inversamente_ordenado,5000,4,9.749199998623226,68349,27420
+Quicksort pivo meio,inversamente_ordenado,5000,4,7.863199993153103,53682,29266
+Heapsort recursivo,inversamente_ordenado,5000,4,16.813700000056997,103227,53436
+Heapsort nao-recursivo,inversamente_ordenado,5000,4,15.56729999720119,103227,53436
+Quicksort pivo aleatorio,inversamente_ordenado,5000,5,10.056600003736094,75470,23980
+Quicksort pivo meio,inversamente_ordenado,5000,5,7.715200001257472,53682,29266
+Heapsort recursivo,inversamente_ordenado,5000,5,16.390899996622466,103227,53436
+Heapsort nao-recursivo,inversamente_ordenado,5000,5,15.382400000817142,103227,53436
+Quicksort pivo aleatorio,quase_ordenado,5000,1,10.574799998721574,73317,32918
+Quicksort pivo meio,quase_ordenado,5000,1,9.641800003009848,69302,26852
+Heapsort recursivo,quase_ordenado,5000,1,18.10029999614926,111709,60398
+Heapsort nao-recursivo,quase_ordenado,5000,1,16.84469999599969,111709,60398
+Quicksort pivo aleatorio,quase_ordenado,5000,2,10.041399997135159,69067,30160
+Quicksort pivo meio,quase_ordenado,5000,2,8.878399996319786,68601,27902
+Heapsort recursivo,quase_ordenado,5000,2,19.19659999839496,111669,60384
+Heapsort nao-recursivo,quase_ordenado,5000,2,18.193099997006357,111669,60384
+Quicksort pivo aleatorio,quase_ordenado,5000,3,11.793499994382728,74941,25298
+Quicksort pivo meio,quase_ordenado,5000,3,9.35810000373749,68686,28136
+Heapsort recursivo,quase_ordenado,5000,3,19.5428999941214,111712,60392
+Heapsort nao-recursivo,quase_ordenado,5000,3,17.497000000730623,111712,60392
+Quicksort pivo aleatorio,quase_ordenado,5000,4,10.200900003837887,70210,25498
+Quicksort pivo meio,quase_ordenado,5000,4,8.8672999991104,69023,27760
+Heapsort recursivo,quase_ordenado,5000,4,17.852400000265334,111681,60344
+Heapsort nao-recursivo,quase_ordenado,5000,4,18.15609999903245,111681,60344
+Quicksort pivo aleatorio,quase_ordenado,5000,5,10.901599998760503,74497,26512
+Quicksort pivo meio,quase_ordenado,5000,5,9.512199998425785,67902,27918
+Heapsort recursivo,quase_ordenado,5000,5,17.985600003157742,111664,60362
+Heapsort nao-recursivo,quase_ordenado,5000,5,17.331800001556985,111664,60362
+Quicksort pivo aleatorio,muitos_repetidos,5000,1,78.62059999752091,1152406,19530
+Quicksort pivo meio,muitos_repetidos,5000,1,79.0015000020503,1159894,16359
+Heapsort recursivo,muitos_repetidos,5000,1,15.962600002239924,100728,52327
+Heapsort nao-recursivo,muitos_repetidos,5000,1,15.414800000144169,100728,52327
+Quicksort pivo aleatorio,muitos_repetidos,5000,2,77.58080000348855,1158833,20470
+Quicksort pivo meio,muitos_repetidos,5000,2,74.64489999983925,1163483,17754
+Heapsort recursivo,muitos_repetidos,5000,2,15.507600001001265,100234,52085
+Heapsort nao-recursivo,muitos_repetidos,5000,2,14.968999996199273,100234,52085
+Quicksort pivo aleatorio,muitos_repetidos,5000,3,78.33000000391621,1154911,20960
+Quicksort pivo meio,muitos_repetidos,5000,3,75.76780000090366,1159099,22833
+Heapsort recursivo,muitos_repetidos,5000,3,15.647899999748915,100431,52110
+Heapsort nao-recursivo,muitos_repetidos,5000,3,15.142500000365544,100431,52110
+Quicksort pivo aleatorio,muitos_repetidos,5000,4,77.26930000353605,1156544,18985
+Quicksort pivo meio,muitos_repetidos,5000,4,75.16340000438504,1159818,18984
+Heapsort recursivo,muitos_repetidos,5000,4,16.836199996760115,100858,52377
+Heapsort nao-recursivo,muitos_repetidos,5000,4,15.222500005620532,100858,52377
+Quicksort pivo aleatorio,muitos_repetidos,5000,5,79.83500000409549,1154512,19493
+Quicksort pivo meio,muitos_repetidos,5000,5,77.74590000190074,1163636,21270
+Heapsort recursivo,muitos_repetidos,5000,5,16.123900000820868,100968,52443
+Heapsort nao-recursivo,muitos_repetidos,5000,5,15.43880000099307,100968,52443
